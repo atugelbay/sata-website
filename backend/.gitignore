@@ -1,0 +1,17 @@
+# Backend ignores
+sata.db
+*.db
+.env
+.env.local
+*.log
+
+# Go
+vendor/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.work
